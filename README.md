@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1117,50:7C3AED,100:00ffe0&height=200&section=header&text=Zanaks%20AI&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Next-Gen%20Full-Stack%20AI%20Coding%20Studio%20(React%20%2B%20Python)&descAlignY=60&descSize=18&animation=fadeIn" alt="Zanaks AI banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1117,50:7C3AED,100:00ffe0&height=200&section=header&text=CODEBUDDY&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Next-Gen%20Full-Stack%20AI%20Coding%20Studio%20(React%20%2B%20Python)&descAlignY=60&descSize=18&animation=fadeIn" alt="Zanaks AI banner"/>
 
 <br/>
 
